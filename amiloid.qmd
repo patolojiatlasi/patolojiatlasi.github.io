@@ -438,11 +438,19 @@ if (!file.exists("./qrcodes/{{template}}-{{stain}}_qrcode.svg")) {
 
 
 
-```{asis}
+```{asis, echo = (language == "TR")}
 
 **Congo Red Birefringence**
 
 [![Video İçin Tıklayın](./screenshots/thumbnail_congored_video.png){width="25%"}](https://www.youtube.com/watch?v=U9glkfQLTm4) [Video İçin Tıklayın](https://www.youtube.com/watch?v=U9glkfQLTm4)
+
+```
+
+```{asis, echo = (language == "EN")}
+
+**Congo Red Birefringence**
+
+[![Click for Video](./screenshots/thumbnail_congored_video.png){width="25%"}](https://www.youtube.com/watch?v=U9glkfQLTm4) [Click for Video](https://www.youtube.com/watch?v=U9glkfQLTm4)
 
 ```
 
