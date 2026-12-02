@@ -170,19 +170,18 @@ görünecektir.
 
 ```{asis, echo = ((language=="EN") & (output_type=="html"))}
 
-Bu sayfadaki görüntülere artırılmış gerçeklik (augmented reality) ile de
-ulaşabilirsiniz[^tamir-1].
+The images on this page can also be viewed with augmented reality[^tamir-1].
 
 [^tamir-1]: [Tarık Atmaca](https://github.com/veterinarypathology3d)
-    tarafından <https://veterinarypathology3d.com/> geliştirilmiştir.
+    developed <https://veterinarypathology3d.com/>.
 
-Karekodu cep telefonunuza okutun:
+Scan the QR code with your mobile phone:
 
 ![](images/AR-tamir.jpeg){fig-align="left" width="100"}
 
-Link ile açılan sayfaya ve kamera erişimine izin verin. Sonra kamerayı
-bu sayfadaki patoloji resimlerine tutun. Tanılar cep telefonunuzda
-görünecektir.
+Allow the page that opens and camera access. Then point the camera
+at the pathology images on this page. The diagnoses will appear on your
+mobile phone.
 
 ```
 
