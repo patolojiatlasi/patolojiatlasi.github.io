@@ -176,9 +176,15 @@ Then check the live page after publishing; a passing build does not show this pr
 
 **Main workflow**: `.github/workflows/Quarto-Render-Bilingual-Book-Push-Other-Repos-GitLab.yml`
 
-Triggers on push (except `.md` files, `lecture-notes/`, `deneme/` dirs, `.gitignore`, `.gitattributes`). Also supports `workflow_dispatch`.
+Push, pull request and the Monday schedule only build and validate; nothing is published. Publishing is opt-in: run it by hand with `publish` set to true:
 
-The workflow: checkout with LFS → convert PNG screenshots to JPG (VIPS) → install Quarto pre-release + TinyTeX → install R + packages → run `bilingual-quarto-book.R` → commit/push to main + mirror repos.
+```bash
+gh workflow run Quarto-Render-Bilingual-Book-Push-Other-Repos-GitLab.yml --ref main -f publish=true
+```
+
+Only that run commits the generated HTML to main ("CI added changes …") and pushes to `patolojiatlasi/EN` and `histopathologyatlas/histopathologyatlas.github.io`. A green push build does not mean the sites changed.
+
+The workflow: checkout with LFS → convert PNG screenshots to JPG (VIPS) → install Quarto pre-release + TinyTeX → install R + packages → run `bilingual-quarto-book.R` → check generated pages → (publish runs only) commit/push to main + mirror repos.
 
 **Other workflows**: `monthly-release.yml` (PDF/EPUB/Word on 1st of month), `lecture-notes.yml`, social media posting workflows.
 
