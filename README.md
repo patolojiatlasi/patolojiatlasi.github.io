@@ -1,10 +1,15 @@
 # Patoloji Atlası / Histopathology Atlas
 
+An open digital pathology atlas for medical education. Explore real whole-slide images (WSI) of histology, immunohistochemistry and cytology cases in a web-based virtual microscope.
+
+Patoloji eğitimi için Türkçe ve İngilizce bir sanal mikroskop atlası. Histoloji, immünohistokimya ve sitoloji olgularına ait tüm kesit görüntülerini tarayıcıda inceleyin.
+
+- **Pathologists, residents and students** can browse the [English Histopathology Atlas](https://www.histopathologyatlas.com/) or [Türkçe Patoloji Atlası](https://www.patolojiatlasi.com/) by organ and pathology topic.
+- **Computational pathology readers** can explore the bilingual Quarto source, [the OpenSeadragon whole-slide viewer](openseadragon/), and the [QuPath extension for viewing atlas slides](https://github.com/sbalci/patolojiatlasi-QuPath).
+
 [![Quarto Render Bilingual Book Push Other Repos GitLab](https://github.com/patolojiatlasi/patolojiatlasi.github.io/actions/workflows/Quarto-Render-Bilingual-Book-Push-Other-Repos-GitLab.yml/badge.svg)](https://github.com/patolojiatlasi/patolojiatlasi.github.io/actions/workflows/Quarto-Render-Bilingual-Book-Push-Other-Repos-GitLab.yml)
 [![Monthly Release](https://github.com/patolojiatlasi/patolojiatlasi.github.io/actions/workflows/monthly-release.yml/badge.svg)](https://github.com/patolojiatlasi/patolojiatlasi.github.io/actions/workflows/monthly-release.yml)
 [![Lecture Notes](https://github.com/patolojiatlasi/patolojiatlasi.github.io/actions/workflows/lecture-notes.yml/badge.svg)](https://github.com/patolojiatlasi/patolojiatlasi.github.io/actions/workflows/lecture-notes.yml)
-
-A comprehensive, bilingual (Turkish/English) digital pathology atlas featuring whole slide images (WSI) for medical education.
 
 ## 🌐 Live Sites
 

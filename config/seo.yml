@@ -1,6 +1,8 @@
 # Descriptions summarize existing page contents, without revealing case diagnoses.
 descriptions:
   TR:
+    gastrit.html: "Lenfositik gastrit dâhil mide biyopsisi olgularının sanal lamlarını inceleyin. H&E ve immünohistokimya boyamalarını yan yana karşılaştırın."
+    yapay-zeka-asistanlari.html: "MCP ile Patoloji Atlası'nı Türkçe veya İngilizce arayın. ChatGPT ve Claude gibi uyumlu asistanlardan eğitim lamlarına ulaşın."
     meme.html: "Meme patolojisi bölümü: inflamatuvar hastalıklar, fibrokistik değişiklikler ve meme tümörü başlıkları."
     BOS.html: "Beyin omurilik sıvısı (BOS) sitolojisi için MGG ve PAP boyalı sanal mikroskop görüntüleri."
     gastro.html: "Özofagus, mide, gastrit, duodenum, kolon ve Crohn hastalığı bölümlerine bağlantılar."
@@ -11,6 +13,8 @@ descriptions:
     qupath-eklentisi.html: "Patoloji Atlası slaytlarını QuPath içinde açmaya yönelik eklentinin kurulumu ve kullanım belgeleri."
     yonetim-gelistirme.html: "Patoloji Atlası'nın geliştirilmesi, vaka seçimi, teknik altyapısı ve sunumlarda kullanılması hakkında bilgiler."
   EN:
+    gastritis.html: "Explore virtual slides of gastric biopsy cases, including lymphocytic gastritis. Compare H&E and immunohistochemistry stains side by side."
+    ai-assistants.html: "Connect the Histopathology Atlas MCP server to search teaching cases in English or Turkish and explore whole-slide images in compatible AI assistants."
     breast.html: "Breast pathology chapter index covering inflammatory disorders, fibrocystic changes and breast tumor categories."
     BOS.html: "Cerebrospinal fluid (CSF) cytology whole-slide images with MGG and PAP stains."
     gastro.html: "Links to the esophagus, stomach, gastritis, duodenum, colon and Crohn's disease chapters."
