@@ -1,6 +1,20 @@
 # Descriptions summarize existing page contents, without revealing case diagnoses.
 descriptions:
   TR:
+    index.html: "Tıp öğrencileri ve patologlar için histopatoloji atlası: histoloji, immünohistokimya ve sitoloji olgularını tüm kesit görüntüleriyle (WSI) sanal mikroskopta inceleyin."
+    giris.html: "Patoloji Atlası'nın kapsamı, vakaların kaynağı ve sanal mikroskop görüntülerinin nasıl kullanılacağı hakkında kısa bir tanıtım."
+    yazarlar.html: "Patoloji Atlası'nı hazırlayan Memorial Patoloji hekimleri, teknikerleri ve diğer kurumlardan katkı veren patologlar."
+    katki.html: "Kendi preparatlarınızla Patoloji Atlası'na nasıl katkıda bulunabileceğinizi ve iletişim bilgilerini öğrenin."
+    teknik.html: "Patolojide kullanılan teknikler: histokimya, kromojenik in situ hibridizasyon (CISH), immünohistokimya ve artefaktlar."
+    akciger.html: "Akciğer tümörleri bölümü: sanal mikroskop görüntüleri ve vaka içeriği."
+    deri.html: "Deri patolojisi bölümü: sanal mikroskop görüntüleri ve vaka içeriği."
+    kemik.html: "Kemik tümörleri bölümü: sanal mikroskop görüntüleri ve vaka içeriği."
+    jineko.html: "Jinekopatoloji bölümü: over ve diğer jinekolojik organlara ait sanal mikroskop görüntüleri ve vaka içeriği."
+    kolon.html: "Kolon patolojisi bölümü: sanal mikroskop görüntüleriyle kolon vakaları (H&E ve ek boyalar)."
+    prostat.html: "Prostat bölümü: sanal mikroskop görüntüleri ve vaka içeriği."
+    kalp.html: "Kalp patolojisi bölümü; vaka içeriği hazırlanıyor."
+    uriner.html: "Üriner sistem patolojisi bölümü; vaka içeriği hazırlanıyor."
+    pankreas.html: "Pankreas tümörleri bölümü: sanal mikroskop görüntüleri ve vaka içeriği."
     gastrit.html: "Lenfositik gastrit dâhil mide biyopsisi olgularının sanal lamlarını inceleyin. H&E ve immünohistokimya boyamalarını yan yana karşılaştırın."
     yapay-zeka-asistanlari.html: "MCP ile Patoloji Atlası'nı Türkçe veya İngilizce arayın. ChatGPT ve Claude gibi uyumlu asistanlardan eğitim lamlarına ulaşın."
     meme.html: "Meme patolojisi bölümü: inflamatuvar hastalıklar, fibrokistik değişiklikler ve meme tümörü başlıkları."
@@ -13,6 +27,20 @@ descriptions:
     qupath-eklentisi.html: "Patoloji Atlası slaytlarını QuPath içinde açmaya yönelik eklentinin kurulumu ve kullanım belgeleri."
     yonetim-gelistirme.html: "Patoloji Atlası'nın geliştirilmesi, vaka seçimi, teknik altyapısı ve sunumlarda kullanılması hakkında bilgiler."
   EN:
+    index.html: "Free histopathology atlas for medical students and pathologists: explore histology, immunohistochemistry and cytology cases as whole-slide images (WSI) in a virtual microscope."
+    introduction.html: "An introduction to the Histopathology Atlas: scope, case sources and how to use the virtual microscope images."
+    authors.html: "The pathologists, assistants and technicians of Memorial Pathology and other institutions who prepared the Histopathology Atlas."
+    contributions.html: "Learn how to contribute your own slides to the Histopathology Atlas, and how to contact us."
+    techniques.html: "Techniques used in pathology: histochemistry, chromogenic in situ hybridization (CISH), immunohistochemistry and artefacts."
+    lung.html: "Lung tumors chapter: whole-slide images and case content."
+    skin.html: "Skin pathology chapter: whole-slide images and case content."
+    bone.html: "Bone tumors chapter: whole-slide images and case content."
+    gynecologic.html: "Gynecopathology chapter: whole-slide images and case content from the ovary and other gynecologic organs."
+    colon.html: "Colon pathology chapter: whole-slide images of colon cases (H&E and additional stains)."
+    prostate.html: "Prostate chapter: whole-slide images and case content."
+    heart.html: "Cardiac pathology chapter; case content is being prepared."
+    urinary.html: "Urinary system pathology chapter; case content is being prepared."
+    pancreas.html: "Pancreatic tumors chapter: whole-slide images and case content."
     gastritis.html: "Explore virtual slides of gastric biopsy cases, including lymphocytic gastritis. Compare H&E and immunohistochemistry stains side by side."
     ai-assistants.html: "Connect the Histopathology Atlas MCP server to search teaching cases in English or Turkish and explore whole-slide images in compatible AI assistants."
     breast.html: "Breast pathology chapter index covering inflammatory disorders, fibrocystic changes and breast tumor categories."
@@ -23,8 +51,5 @@ descriptions:
     hacettepecom.html: "Whole-slide images and teaching videos from Hacettepe University's case-of-the-month collection."
     malignant-liver-tumors.html: "Cases and whole-slide images covering malignant tumors of the liver."
     qupath-extension.html: "Installation and usage documentation for the extension that opens Pathology Atlas slides in QuPath."
-# The mapped English contributions page still contains Turkish-only prose.
-# Do not advertise it as an English translation until that content is localized.
-hreflang-exclude:
-  - katki.html
-  - contributions.html
+# Pages that must not be advertised as translations of each other.
+hreflang-exclude: []

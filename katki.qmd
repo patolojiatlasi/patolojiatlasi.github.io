@@ -12,33 +12,58 @@ output_type <- knitr::opts_knit$get("rmarkdown.pandoc.to")
 ```
 
 
+```{asis, echo = (language == "TR")}
+
 # Katkıda Bulunmak İçin {#sec-katki}
 
-H&E ya da özel boyalı preparatlarınızı bize elden ya da kargo ile
+H&E ya da özel boyalı preparatlarınızı bize elden ya da kargoyla
 ulaştırırsanız, onları tarayıp atlasa ekleyebiliriz.
 
 Halihazırda taranmış preparatlarınızı bulut üzerinden
-[eposta](mailto:bilgi@patolojiatlasi.com) ile paylaşırsanız, onları da
+[e-posta](mailto:bilgi@patolojiatlasi.com) ile paylaşırsanız, onları da
 ekleyebiliriz.
 
-Preparatın olduğu sayfaya eklenmek üzere
+Preparatın yer alacağı sayfaya eklenmek üzere şu bilgileri
+[bilgi\@patolojiatlasi.com](mailto:bilgi@patolojiatlasi.com) adresine
+iletin:
 
-```         
-Adınızı,
+- Adınız
+- Kurumunuz
+- Yönlendirilmesini istediğiniz iletişim bağlantısı (web sitesi ya da
+  e-posta)
+- Eklemek istediğiniz ek klinik bilgi, görüntü ya da notlar
 
-Kurumunuzu
+Adres: Doç. Dr. Serdar Balcı, Memorial Patoloji Laboratuvarı, Ortadoğu
+Plaza Kat: 14, Kaptanpaşa Mah. Piyalepaşa Bulvarı, Okmeydanı Cd. No: 73,
+34384 Şişli/İstanbul
 
-Yönlendirilmesini istediğiniz iletişim linkini (web ya da e-posta)
-
-Eklemek istediğiniz ek klinik bilgi, resim ya da notları
 ```
 
-[bilgi\@patolojiatlasi.com](mailto:bilgi@patolojiatlasi.com) adresine
-iletiniz.
 
-Adres: Doç.Dr.Serdar Balcı Memorial Patoloji Laboratuvarı, Ortadoğu
-Plaza Kat:14, Kaptanpaşa Mah. Piyalepaşa Bulvarı, Okmeydanı Cd No:73,
-34384 Şişli/İstanbul
+```{asis, echo = (language == "EN")}
+
+# How to Contribute {#sec-contribute}
+
+If you bring or ship your H&E or special-stained slides to us, we can scan
+them and add them to the atlas.
+
+If you already have scanned slides, share them through a cloud service by
+[e-mail](mailto:bilgi@patolojiatlasi.com) and we can add those as well.
+
+To add your slides to the relevant page, please send the following to
+[bilgi\@patolojiatlasi.com](mailto:bilgi@patolojiatlasi.com):
+
+- Your name
+- Your institution
+- The contact link you would like readers to be directed to (website or
+  e-mail)
+- Any additional clinical information, images or notes you would like to add
+
+Address: Assoc. Prof. Serdar Balcı, Memorial Pathology Laboratory, Ortadoğu
+Plaza Floor 14, Kaptanpaşa Mah. Piyalepaşa Bulvarı, Okmeydanı Cd. No: 73,
+34384 Şişli/Istanbul, Türkiye
+
+```
 
 
 ```{asis, echo = (output_type=="html")}

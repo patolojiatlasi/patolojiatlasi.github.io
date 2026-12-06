@@ -19,11 +19,11 @@ output_type <- knitr::opts_knit$get("rmarkdown.pandoc.to")
 
 # Giriş {#sec-giris .unnumbered}
 
-Patoloji Atlası Memorial Patoloji arşivinden ve diğer kurumlardan katkı
-yapan meslektaşlarımızın koleksiyonlarından oluşmaktadır.
+Patoloji Atlası, Memorial Patoloji arşivindeki vakalardan ve diğer kurumlardan
+katkı veren meslektaşlarımızın koleksiyonlarından oluşmaktadır.
 
-[Katkı yapmak ve kendi vakalarınız ekletmek için lütfen iletişime
-geçin](https://www.patolojiatlasi.com/katki.html).
+[Katkıda bulunmak ve kendi vakalarınızı eklemek için lütfen bizimle
+iletişime geçin](https://www.patolojiatlasi.com/katki.html).
 
 ```
 
@@ -33,7 +33,7 @@ geçin](https://www.patolojiatlasi.com/katki.html).
 
 # Introduction {#sec-introduction .unnumbered}
 
-Histopathology Atlas is a collection of cases from Archives of Memorial Pathology and contributions from pathologists in other institutions.
+Histopathology Atlas is a collection of cases from the Memorial Pathology archive and contributions from pathologists at other institutions.
 
 [Please contact us to contribute and add your own cases](https://www.histopathologyatlas.com/contributions.html).
 
@@ -65,7 +65,7 @@ cat(lastupdate)
 ```{asis, echo = (language == "TR")}
 
 Sosyal medyadan derlenen görüntülerden oluşan [patoloji notları için
-tıklayınız](https://www.patolojinotlari.com/).
+tıklayın](https://www.patolojinotlari.com/).
 
 ```
 
@@ -156,11 +156,11 @@ ulaşabilirsiniz[^tamir-1].
 [^tamir-1]: [Tarık Atmaca](https://github.com/veterinarypathology3d)
     tarafından <https://veterinarypathology3d.com/> geliştirilmiştir.
 
-Karekodu cep telefonunuza okutun:
+Karekodu cep telefonunuzla okutun:
 
 ![](images/AR-tamir.jpeg){fig-align="left" width="100"}
 
-Link ile açılan sayfaya ve kamera erişimine izin verin. Sonra kamerayı
+Bağlantıyla açılan sayfaya ve kamera erişimine izin verin. Sonra kamerayı
 bu sayfadaki patoloji resimlerine tutun. Tanılar cep telefonunuzda
 görünecektir.
 
@@ -179,7 +179,7 @@ Scan the QR code with your mobile phone:
 
 ![](images/AR-tamir.jpeg){fig-align="left" width="100"}
 
-Allow the page that opens and camera access. Then point the camera
+Allow the page that opens, and allow camera access. Then point the camera
 at the pathology images on this page. The diagnoses will appear on your
 mobile phone.
 
