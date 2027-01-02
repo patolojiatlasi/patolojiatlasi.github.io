@@ -45,7 +45,7 @@ set_meta <- function(head, attribute, key, value) {
 # schema.org JSON-LD (static facts only; no case data, no personal contact details).
 author_person <- list(
   "@type" = "Person",
-  name = "Serdar Balçı",
+  name = "Serdar Balcı",
   url = "https://www.serdarbalci.com",
   identifier = "https://orcid.org/0000-0002-7852-3851",
   sameAs = list("https://orcid.org/0000-0002-7852-3851"),
@@ -120,6 +120,16 @@ for (path in paths[[edition]]) {
     cover_url <- paste0(editions[[edition]]$root, cover)
     set_meta(head, "property", "og:image", cover_url)
     set_meta(head, "name", "twitter:image", cover_url)
+  }
+  # Quarto percent-encodes leading '@' in twitter:creator / twitter:site handles.
+  for (tw_key in c("twitter:creator", "twitter:site")) {
+    tw_nodes <- xml2::xml_find_all(head, paste0("meta[@name='", tw_key, "']"))
+    for (tw_node in tw_nodes) {
+      tw_val <- xml2::xml_attr(tw_node, "content")
+      if (!is.na(tw_val) && grepl("^%40", tw_val)) {
+        xml2::xml_set_attr(tw_node, "content", sub("^%40", "@", tw_val))
+      }
+    }
   }
   xml2::xml_remove(xml2::xml_find_all(head, "script[@type='application/ld+json']"))
   ld <- xml2::xml_add_child(head, "script", as.character(jsonld_for(path, head, links)))

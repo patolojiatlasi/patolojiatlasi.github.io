@@ -20,19 +20,18 @@ output_type <- knitr::opts_knit$get("rmarkdown.pandoc.to")
 
 ```{asis, echo = (language == "TR")}
 
-- İngilizce sürüm için [tıklayın](https://www.histopathologyatlas.com/).  
+- [İngilizce sürüm (Histopathology Atlas)](https://www.histopathologyatlas.com/).
 
-- Sosyal medyadan derlenen görüntülerden oluşan patoloji notları için [tıklayın](https://www.patolojinotlari.com/).  
+- Sosyal medyadan derlenen görüntülerden oluşan [Patoloji Notları](https://www.patolojinotlari.com/).
 
 ```
 
 
 ```{asis, echo = (language == "EN")}
 
-- Türkçe Atlas için [tıklayın](https://www.patolojiatlasi.com/).  
+- [Türkçe Patoloji Atlası](https://www.patolojiatlasi.com/).
 
-- For social media based pathology notes [click here](https://www.patolojinotlari.com/).  
-
+- Social media based [Pathology Notes (Patoloji Notları)](https://www.patolojinotlari.com/).
 
 ```
 
@@ -95,10 +94,6 @@ https://apple.co/44WLy11
 
 
 
-<br><br><br><br>
-<br><br><br><br>
-<br><br><br><br>
-
 ---
 
 **Atıf - Citation**
@@ -110,12 +105,12 @@ https://apple.co/44WLy11
 
 | **Atıf - Citation**                                                                                                                                                                                                                                                                                     |
 |------------------------------------------------------------------------|
-| [![](https://zenodo.org/badge/452585667.svg)](https://zenodo.org/badge/latestdoi/452585667)                                                                                                                                                                                                              |
+| [![Zenodo DOI](https://zenodo.org/badge/452585667.svg)](https://zenodo.org/badge/latestdoi/452585667)                                                                                                                                                                                                   |
 | [Open Science Framework DOI: 10.17605/OSF.IO/6W5K8](https://osf.io/6w5k8/)                                                                                                                                                                                                                               |
-| [![](https://img.shields.io/github/issues/patolojiatlasi/patolojiatlasi.github.io)](https://github.com/patolojiatlasi/patolojiatlasi.github.io/issues)                                                                                                                                                   |
-| [![](https://img.shields.io/github/license/patolojiatlasi/patolojiatlasi.github.io)](https://github.com/patolojiatlasi/patolojiatlasi.github.io/blob/main/LICENSE)                                                                                                                                       |
-| <a href="https://twitter.com/intent/tweet?text=Wow:&url=https%3A%2F%2Fwww.patolojiatlasi.com%2F%20@patolojinotlari%20@serdarbalci%20"><img src="https://img.shields.io/twitter/url?label=Patoloji%20Atlas%C4%B1&amp;style=social&amp;url=https%3A%2F%2Fwww.patolojiatlasi.com%2F" alt="Twitter"/></a>    |
-| <a href="https://twitter.com/intent/tweet?text=Wow:&url=https%3A%2F%2Fwww.patolojinotlari.com%2F%20@patolojinotlari%20@serdarbalci%20"><img src="https://img.shields.io/twitter/url?label=Patoloji%20Notlar%C4%B1&amp;style=social&amp;url=https%3A%2F%2Fwww.patolojinotlari.com%2F" alt="Twitter"/></a> |
+| [![GitHub Issues](https://img.shields.io/github/issues/patolojiatlasi/patolojiatlasi.github.io)](https://github.com/patolojiatlasi/patolojiatlasi.github.io/issues)                                                                                                                                      |
+| [![License](https://img.shields.io/github/license/patolojiatlasi/patolojiatlasi.github.io)](https://github.com/patolojiatlasi/patolojiatlasi.github.io/blob/main/LICENSE)                                                                                                                              |
+| <a href="https://twitter.com/intent/tweet?text=Wow:&url=https%3A%2F%2Fwww.patolojiatlasi.com%2F%20@patolojinotlari%20@serdarbalci%20"><img src="https://img.shields.io/twitter/url?label=Patoloji%20Atlas%C4%B1&amp;style=social&amp;url=https%3A%2F%2Fwww.patolojiatlasi.com%2F" alt="Share Patoloji Atlası on Twitter"/></a>    |
+| <a href="https://twitter.com/intent/tweet?text=Wow:&url=https%3A%2F%2Fwww.patolojinotlari.com%2F%20@patolojinotlari%20@serdarbalci%20"><img src="https://img.shields.io/twitter/url?label=Patoloji%20Notlar%C4%B1&amp;style=social&amp;url=https%3A%2F%2Fwww.patolojinotlari.com%2F" alt="Share Patoloji Notları on Twitter"/></a> |
 
 
 
@@ -130,7 +125,7 @@ https://apple.co/44WLy11
 ```{asis, echo = (output_type=="html")}
 
 ::: {.iframeContainer}
-<h3 id="heading"></h3>
+<h2 id="heading">Case of The Day</h2>
 <iframe id="randomIframe" title="Case of The Day"></iframe>
 :::
 

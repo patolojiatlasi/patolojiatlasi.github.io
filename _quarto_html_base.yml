@@ -24,8 +24,8 @@ format:
       warning: false
     include-in-header:
       - text: |
+          <link rel="preconnect" href="https://images.patolojiatlasi.com">
           <script defer src="script.js"></script>
-          <script defer src="webpages.js"></script>
           <script defer src="/wsi-tabs.js"></script>
     filters:
       - collapse-social-embeds
